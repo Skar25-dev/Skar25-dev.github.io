@@ -1,15 +1,130 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Daniel · Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daniel Sánchez Daneri · Portfolio</title>
+  <meta name="description" content="Desarrollador backend (Business Central, Python) con interés en datos e IA. Proyectos, experiencia y contacto.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <main>
-        <h1>Daniel</h1>
-        <p>Aquí irá mi presentación</p>
-    </main>
+  <header class="top">
+    <div class="wrap bar">
+      <span class="brand">Daniel Sánchez Daneri</span>
+      <button id="lang" type="button" aria-label="Cambiar idioma / Change language">EN</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- PRESENTACIÓN -->
+    <section class="intro">
+      <h1 data-lang="es">Desarrollador backend, con rumbo a los datos y la IA</h1>
+      <h1 data-lang="en">Backend developer, heading towards data and AI</h1>
+
+      <p data-lang="es">Soy desarrollador de Business Central certificado por Microsoft (MB-820), con un año de experiencia creando extensiones en AL y herramientas a medida en C#. Quiero dedicarme al desarrollo backend y crecer hacia la IA y los datos; en mis proyectos propios lo practico con Python: un sistema de reportes automáticos y un predictor de resultados de fútbol con web en producción. Vivo en Castellón y busco trabajo allí o en remoto.</p>
+      <p data-lang="en">I'm a Microsoft-certified (MB-820) Business Central developer with a year of experience building AL extensions and custom C# tools. I want to work in backend development and grow towards AI and data; in my own projects I practise it with Python: an automated reporting system and a football match predictor running in production. I live in Castellón, Spain, and I'm looking for work there or remote.</p>
+
+      <p class="links">
+        <a href="https://github.com/Skar25-dev">GitHub</a>
+        <a href="https://www.linkedin.com/in/daniel-sanchez-daneri/">LinkedIn</a>
+        <a href="mailto:sanchezdaneri@gmail.com">sanchezdaneri@gmail.com</a>
+      </p>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section>
+      <h2 data-lang="es">Proyectos</h2>
+      <h2 data-lang="en">Projects</h2>
+
+      <article class="project">
+        <h3>Match Predictor</h3>
+        <p data-lang="es">Predictor de resultados (1X2) de La Liga y Segunda, con web en producción, comparado con las cuotas del mercado.</p>
+        <p data-lang="en">A 1X2 match-outcome predictor for La Liga and Segunda, live on the web and benchmarked against bookmaker odds.</p>
+        <ul data-lang="es">
+          <li>Backtest temporal de 5 temporadas sin fuga de información, con Elo, regresión logística y un modelo de goles (Dixon-Coles).</li>
+          <li>Registro diario automático (GitHub Actions) que guarda cada predicción antes del partido para medirla sin trampa.</li>
+          <li>FastAPI, Docker, CI con más de 300 tests, MLflow y despliegue en Render.</li>
+        </ul>
+        <ul data-lang="en">
+          <li>5-season temporal backtest with no data leakage, comparing Elo, logistic regression and a Dixon-Coles goals model.</li>
+          <li>Daily automated log (GitHub Actions) that stores each prediction before kickoff so it can be scored honestly.</li>
+          <li>FastAPI, Docker, CI with 300+ tests, MLflow and deployment on Render.</li>
+        </ul>
+        <p class="result" data-lang="es"><strong>Resultado:</strong> el modelo no supera al mercado (log-loss 1,018 frente a 1,001). El proyecto mide esa distancia en lugar de ocultarla.</p>
+        <p class="result" data-lang="en"><strong>Result:</strong> the model does not beat the market (log-loss 1.018 vs 1.001). The project measures that gap instead of hiding it.</p>
+        <p class="links">
+          <a href="https://match-predictor-r2tr.onrender.com">Demo</a>
+          <a href="https://github.com/Skar25-dev/match-predictor"><span data-lang="es">Código</span><span data-lang="en">Code</span></a>
+        </p>
+      </article>
+
+      <article class="project">
+        <h3>BPAR System</h3>
+        <p data-lang="es">Sistema de automatización de reportes: ejecuta consultas SQL de forma programada, genera informes en Excel y los envía por correo.</p>
+        <p data-lang="en">A report-automation system: it runs scheduled SQL queries, builds Excel reports and emails them.</p>
+        <ul data-lang="es">
+          <li>Aplicación full-stack con FastAPI, Pandas y APScheduler.</li>
+          <li>Pensado para eliminar tareas manuales repetitivas en procesos de empresa.</li>
+        </ul>
+        <ul data-lang="en">
+          <li>Full-stack application built with FastAPI, Pandas and APScheduler.</li>
+          <li>Designed to remove repetitive manual work from business processes.</li>
+        </ul>
+        <p class="links">
+          <a href="https://github.com/Skar25-dev/business-process-automation-reports"><span data-lang="es">Código</span><span data-lang="en">Code</span></a>
+        </p>
+      </article>
+    </section>
+
+    <!-- EXPERIENCIA Y FORMACIÓN -->
+    <section>
+      <h2 data-lang="es">Experiencia y formación</h2>
+      <h2 data-lang="en">Experience and education</h2>
+      <dl class="timeline">
+        <dt data-lang="es">2024 – 2025 · ITBacking, Castellón</dt>
+        <dt data-lang="en">2024 – 2025 · ITBacking, Castellón</dt>
+        <dd data-lang="es"><strong>Desarrollador de ERP.</strong> Extensiones de Business Central en AL (tablas, páginas e informes), un programa en C# para TEN Solutions que lee datos del ERP y una aplicación en Visual Basic con pistola lectora.</dd>
+        <dd data-lang="en"><strong>ERP developer.</strong> Business Central extensions in AL (tables, pages and reports), a C# program for TEN Solutions that reads ERP data, and a Visual Basic barcode-scanner application.</dd>
+
+        <dt data-lang="es">2024 – 2025 · IES El Caminás</dt>
+        <dt data-lang="en">2024 – 2025 · IES El Caminás</dt>
+        <dd data-lang="es"><strong>Curso de especialización en IA y Big Data.</strong> Nota media 9,20. Antes, ciclos DAM y SMR (2020–2024).</dd>
+        <dd data-lang="en"><strong>Specialisation course in AI and Big Data.</strong> Average grade 9.20/10. Before that, DAM and SMR vocational degrees (2020–2024).</dd>
+
+        <dt data-lang="es">Oct. 2026 – oct. 2027</dt>
+        <dt data-lang="en">Oct 2026 – Oct 2027</dt>
+        <dd data-lang="es"><strong>Microsoft Certified: Dynamics 365 Business Central Developer Associate (MB-820).</strong></dd>
+        <dd data-lang="en"><strong>Microsoft Certified: Dynamics 365 Business Central Developer Associate (MB-820).</strong></dd>
+      </dl>
+    </section>
+
+    <!-- TECNOLOGÍAS -->
+    <section>
+      <h2 data-lang="es">Tecnologías</h2>
+      <h2 data-lang="en">Technologies</h2>
+      <dl class="stack">
+        <dt data-lang="es">Backend y datos</dt><dt data-lang="en">Backend and data</dt>
+        <dd>Python (FastAPI), SQL, Pandas, SQLAlchemy, Pydantic, C#</dd>
+        <dt data-lang="es">IA y ML</dt><dt data-lang="en">AI and ML</dt>
+        <dd>scikit-learn, MLflow</dd>
+        <dt data-lang="es">ERP y automatización</dt><dt data-lang="en">ERP and automation</dt>
+        <dd>Business Central (AL), APScheduler, SMTP</dd>
+        <dt data-lang="es">Herramientas</dt><dt data-lang="en">Tools</dt>
+        <dd>Docker, Git, GitHub Actions</dd>
+        <dt data-lang="es">Web</dt><dt data-lang="en">Web</dt>
+        <dd>HTML, CSS, JavaScript, Jinja2</dd>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <span data-lang="es">Hecho a mano con HTML y CSS. Inglés B1/B2.</span>
+    <span data-lang="en">Handmade with HTML and CSS. English B1/B2.</span>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>

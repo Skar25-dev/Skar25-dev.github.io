@@ -19,6 +19,7 @@
   </header>
 
   <main class="wrap">
+
     <!-- PRESENTACIÓN -->
     <section class="intro">
       <h1 data-lang="es">Desarrollador backend, con rumbo a los datos y la IA</h1>
@@ -62,9 +63,72 @@
       </article>
 
       <article class="project">
+        <h3>F1 StewardBot</h3>
+        <p data-lang="es">Asistente que analiza incidentes de Fórmula 1 a partir de una imagen: decide si merecen sanción, describe lo ocurrido y propone el artículo del reglamento aplicable.</p>
+        <p data-lang="en">An assistant that analyses Formula 1 incidents from an image: it decides whether they deserve a penalty, describes what happened and suggests the applicable regulation article.</p>
+        <ul data-lang="es">
+          <li>Clasificador binario (con sanción / sin sanción) con ResNet-152 preentrenada y ajustada con PyTorch.</li>
+          <li>Descripción técnica del incidente con LLaVA ejecutado en local mediante Ollama.</li>
+          <li>Búsqueda en una base de artículos de la FIA y aplicación de escritorio con Tkinter.</li>
+        </ul>
+        <ul data-lang="en">
+          <li>Binary classifier (penalty / no penalty) built on a pretrained ResNet-152, fine-tuned with PyTorch.</li>
+          <li>Technical description of the incident using LLaVA, run locally through Ollama.</li>
+          <li>Lookup over a knowledge base of FIA articles, plus a Tkinter desktop app.</li>
+        </ul>
+        <p class="result" data-lang="es"><strong>Resultado:</strong> con validación cruzada agrupada por incidente, el clasificador acierta un 59 % (el 53 % se obtiene respondiendo siempre lo mismo). Con 293 imágenes, apenas supera al azar; medirlo sin fuga era el objetivo.</p>
+        <p class="result" data-lang="en"><strong>Result:</strong> with cross-validation grouped by incident, the classifier reaches 59% accuracy (53% by always answering the same). With 293 images it barely beats chance; measuring it without leakage was the point.</p>  
+        <p class="links">
+          <a href="https://github.com/Skar25-dev/F1-StewardBot"><span data-lang="es">Código</span><span data-lang="en">Code</span></a>
+        </p>
+      </article>
+
+      <article class="project">
+        <h3>PokeLens</h3>
+        <p data-lang="es">App móvil que identifica cartas Pokémon a partir de una foto y estima su valor con precios de mercado.</p>
+        <p data-lang="en">A mobile app that identifies Pokémon cards from a photo and estimates their value using market prices.</p>
+        <ul data-lang="es">
+          <li>Reconocimiento de la carta con Gemini Vision y consulta de precios (Cardmarket y TCGPlayer) mediante la PokéTCG API.</li>
+          <li>Colección personal con valor total y desglose por rareza.</li>
+          <li>Backend con FastAPI, SQLAlchemy y SQLite; autenticación con JWT y contraseñas cifradas con bcrypt.</li>
+          <li>Aplicación con React Native (Expo) y TypeScript.</li>
+        </ul>
+        <ul data-lang="en">
+          <li>Card recognition with Gemini Vision and price lookup (Cardmarket and TCGPlayer) through the PokéTCG API.</li>
+          <li>Personal collection with total value and a breakdown by rarity.</li>
+          <li>Backend built with FastAPI, SQLAlchemy and SQLite; JWT authentication and bcrypt-hashed passwords.</li>
+          <li>React Native (Expo) and TypeScript mobile app.</li>
+        </ul>
+        <p class="links">
+          <a href="https://github.com/Skar25-dev/PokeLens"><span data-lang="es">Código</span><span data-lang="en">Code</span></a>
+        </p>
+      </article>
+
+      <article class="project">
+        <h3>IntelliBusiness Suite</h3>
+        <p data-lang="es">Plataforma de automatización e inteligencia de negocio: informes programados por correo y previsión de demanda con alertas de stock. Integra y amplía mis proyectos BPAR y StockWise AI.</p>
+        <p data-lang="en">A business automation and intelligence platform: scheduled email reports and demand forecasting with stock alerts. It combines and extends my earlier BPAR and StockWise AI projects.</p>
+        <ul data-lang="es">
+          <li>Informes en Excel y PDF enviados por correo con APScheduler, y alertas según los días de cobertura del stock.</li>
+          <li>Modelo Random Forest de previsión de demanda y panel con FastAPI, Jinja2 y Chart.js.</li>
+          <li>Docker con PostgreSQL, tests con pytest y CI con GitHub Actions.</li>
+        </ul>
+        <ul data-lang="en">
+          <li>Excel and PDF reports emailed via APScheduler, plus alerts based on days of stock cover.</li>
+          <li>Random Forest demand-forecasting model and a FastAPI, Jinja2 and Chart.js dashboard.</li>
+          <li>Docker with PostgreSQL, pytest tests and GitHub Actions CI.</li>
+        </ul>
+        <p class="result" data-lang="es"><strong>Nota:</strong> funciona con datos de demostración generados, no con ventas reales.</p>
+        <p class="result" data-lang="en"><strong>Note:</strong> it runs on generated demo data, not real sales.</p>
+        <p class="links">
+          <a href="https://github.com/Skar25-dev/IntelliBusiness-Suite"><span data-lang="es">Código</span><span data-lang="en">Code</span></a>
+        </p>
+      </article>
+      
+      <article class="project">
         <h3>BPAR System</h3>
-        <p data-lang="es">Sistema de automatización de reportes: ejecuta consultas SQL de forma programada, genera informes en Excel y los envía por correo.</p>
-        <p data-lang="en">A report-automation system: it runs scheduled SQL queries, builds Excel reports and emails them.</p>
+        <p data-lang="es">Sistema de automatización de reportes: ejecuta consultas SQL de forma programada, genera informes en Excel y los envía por correo. Base de IntelliBusiness Suite.</p>
+        <p data-lang="en">A report-automation system: it runs scheduled SQL queries, builds Excel reports and emails them. The foundation of IntelliBusiness Suite.</p>
         <ul data-lang="es">
           <li>Aplicación full-stack con FastAPI, Pandas y APScheduler.</li>
           <li>Pensado para eliminar tareas manuales repetitivas en procesos de empresa.</li>
@@ -73,11 +137,51 @@
           <li>Full-stack application built with FastAPI, Pandas and APScheduler.</li>
           <li>Designed to remove repetitive manual work from business processes.</li>
         </ul>
+        <p class="result" data-lang="es"><strong>Nota:</strong> funciona con datos de ejemplo generados.</p>
+        <p class="result" data-lang="en"><strong>Note:</strong> it runs on generated sample data.</p>
         <p class="links">
           <a href="https://github.com/Skar25-dev/business-process-automation-reports"><span data-lang="es">Código</span><span data-lang="en">Code</span></a>
         </p>
       </article>
-    </section>
+
+      <article class="project">
+        <h3>StockWise AI</h3>
+        <p data-lang="es">Sistema de previsión de demanda e inventario: predice las ventas y recomienda cuánto comprar. Integrado después en IntelliBusiness Suite.</p>
+        <p data-lang="en">A demand-forecasting and inventory system: it predicts sales and recommends how much to buy. Later combined into IntelliBusiness Suite.</p>
+        <ul data-lang="es">
+          <li>Modelo Random Forest (scikit-learn) con variables de calendario, ventas del día anterior y media móvil de 7 días.</li>
+          <li>Estado del inventario (crítico, bajo, óptimo) según la cobertura de stock y cálculo de stock de seguridad.</li>
+          <li>API de inferencia y panel con FastAPI, Jinja2 y Chart.js que compara ventas reales y previstas.</li>
+        </ul>
+        <ul data-lang="en">
+          <li>Random Forest model (scikit-learn) using calendar features, previous-day sales and a 7-day rolling mean.</li>
+          <li>Inventory status (critical, low, optimal) based on stock coverage, plus safety-stock calculation.</li>
+          <li>Inference API and dashboard built with FastAPI, Jinja2 and Chart.js, comparing actual and forecast sales.</li>
+        </ul>
+        <p class="result" data-lang="es"><strong>Nota:</strong> funciona con datos de demostración generados, no con ventas reales.</p>
+        <p class="result" data-lang="en"><strong>Note:</strong> it runs on generated demo data, not real sales.</p>
+        <p class="links">
+          <a href="https://github.com/Skar25-dev/StockWise-AI"><span data-lang="es">Código</span><span data-lang="en">Code</span></a>
+        </p>
+      </article>
+
+
+      <article class="project">
+        <h3>Kilómetros y Céntimos</h3>
+        <p data-lang="es">App móvil para controlar los gastos del coche: repostajes, kilometraje y mecánico, con estadísticas.</p>
+        <p data-lang="en">A mobile app to track car costs: refuels, mileage and mechanic visits, with charts.</p>
+        <ul data-lang="es">
+          <li>Escáner de tickets de gasolinera con OCR (Google ML Kit) que rellena litros, precio y fecha.</li>
+          <li>Flutter con Supabase para inicio de sesión y datos en la nube, y gráficos filtrables por semana, mes o año.</li>
+        </ul>
+        <ul data-lang="en">
+          <li>Fuel-receipt scanner using OCR (Google ML Kit) that fills in litres, price and date.</li>
+          <li>Flutter with Supabase for login and cloud data, and charts filterable by week, month or year.</li>
+        </ul>
+        <p class="links">
+          <a href="https://github.com/Skar25-dev/KilometrosYCentimos"><span data-lang="es">Código</span><span data-lang="en">Code</span></a>
+        </p>
+      </article>
 
     <!-- EXPERIENCIA Y FORMACIÓN -->
     <section>
@@ -114,13 +218,13 @@
         <dt data-lang="es">Backend y datos</dt><dt data-lang="en">Backend and data</dt>
         <dd>Python (FastAPI), SQL, Pandas, SQLAlchemy, Pydantic, C#</dd>
         <dt data-lang="es">IA y ML</dt><dt data-lang="en">AI and ML</dt>
-        <dd>scikit-learn, MLflow</dd>
+        <dd>scikit-learn, PyTorch, MLflow, Ollama (LLaVA), Gemini API</dd>
         <dt data-lang="es">ERP y automatización</dt><dt data-lang="en">ERP and automation</dt>
         <dd>Business Central (AL), APScheduler, SMTP</dd>
+        <dt data-lang="es">Móvil y web</dt><dt data-lang="en">Mobile and web</dt>
+        <dd>React Native (Expo), TypeScript, Flutter, Supabase, HTML, CSS, JavaScript, Jinja2</dd>
         <dt data-lang="es">Herramientas</dt><dt data-lang="en">Tools</dt>
         <dd>Docker, Git, GitHub Actions</dd>
-        <dt data-lang="es">Web</dt><dt data-lang="en">Web</dt>
-        <dd>HTML, CSS, JavaScript, Jinja2</dd>
       </dl>
     </section>
   </main>
